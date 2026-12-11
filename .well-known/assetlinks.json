@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.sylvestersarup_max.havorredkort",
+    "sha256_cert_fingerprints": ["99:55:45:3D:89:84:40:22:73:63:EA:0E:12:D9:B1:D1:F8:06:CB:AA:98:E1:A8:8D:E9:8C:58:1C:33:D0:81:10"]
+  }
+}]
